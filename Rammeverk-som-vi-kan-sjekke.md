@@ -19,4 +19,3 @@ Andre:
 
 * spine
 * underscorejs
-* 
