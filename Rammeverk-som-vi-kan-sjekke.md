@@ -19,3 +19,4 @@ Andre:
 
 * spine
 * underscorejs
+* jQuery plugins
