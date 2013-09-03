@@ -20,3 +20,4 @@ Andre:
 * spine
 * underscorejs
 * jQuery plugins
+* jQuery Mobile 1.0RC1 har mange XSS sårbarheter. Legge inn følgende [sårbarheter](http://osvdb.org/search/search?search%5Bvuln_title%5D=jquery&search%5Btext_type%5D=titles&search%5Bs_date%5D=&search%5Be_date%5D=&search%5Brefid%5D=&search%5Breferencetypes%5D=&search%5Bvendors%5D=&search%5Bcvss_score_from%5D=&search%5Bcvss_score_to%5D=&search%5Bcvss_av%5D=*&search%5Bcvss_ac%5D=*&search%5Bcvss_a%5D=*&search%5Bcvss_ci%5D=*&search%5Bcvss_ii%5D=*&search%5Bcvss_ai%5D=*&kthx=search).
