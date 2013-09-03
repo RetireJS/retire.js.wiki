@@ -2,7 +2,7 @@
 
 ### Fra http://todomvc.com/
 * **backbone**
-* **KnockoutJS**
+* **KnockoutJS** - Stian
 * **Dojo** 
 * **YUI** - Erlend - påbegynt
 * **Agility.js** 
