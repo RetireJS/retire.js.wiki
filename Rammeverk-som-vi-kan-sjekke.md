@@ -1,6 +1,6 @@
 Fra http://todomvc.com/
 
-* emberjs  - Erlend - halvferdig
+* emberjs  - Erlend - Ferdig
 * backbone
 * angularjs
 * KnockoutJS 
