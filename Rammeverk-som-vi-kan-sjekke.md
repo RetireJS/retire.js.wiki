@@ -3,7 +3,7 @@
 ### Fra http://todomvc.com/
 * **backbone**
 * **KnockoutJS** - Stian
-* **Dojo** 
+* **Dojo** - Erlend - Påbegynt
 * **YUI** - Erlend - påbegynt
 * **Agility.js** 
 * **Knockback.js** 
@@ -13,6 +13,13 @@
 * **Sammyjs**
 * **Ext.js** - Litt usikker på om vi skal ta med denne, ser ut til å være kun en issue i gammel eksempelkode : http://www.cvedetails.com/cve/CVE-2007-2285/
 * **Stapes**
+
+### Fra https://developers.google.com/speed/libraries/devguide
+* **Chrome Frame**
+* **MooTools**
+* **script.aculo.us**
+* **SWFObject**
+* **Web Font Loader**
 
 ### Andre:
 
