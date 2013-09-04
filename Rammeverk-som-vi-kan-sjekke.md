@@ -25,6 +25,7 @@
 
 * **spine**
 * **underscorejs**
+* **zepto**
 * **jQuery plugins**
  * **jQuery.rs**
  * **jQuery.royalslider**
