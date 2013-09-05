@@ -1,7 +1,7 @@
 ## Up for grabs
 
 ### Fra http://todomvc.com/
-* **backbone**
+* **backbone** - Erlend
 * **KnockoutJS** - Stian
 * **Agility.js** 
 * **Knockback.js** 
