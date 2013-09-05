@@ -17,7 +17,6 @@
 ### Andre:
 
 * **spine**
-* **underscorejs**
 * **zepto**
 * **jQuery plugins**
  * **jQuery.rs**
@@ -47,3 +46,4 @@
 * **Stapes** - Erlend
 * **MooTools** - Erlend
 * **script.aculo.us** - Erlend
+* **underscorejs** - Erlend
