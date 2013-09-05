@@ -6,7 +6,6 @@
 
 
 ### Fra https://developers.google.com/speed/libraries/devguide
-* **SWFObject**
 * **Web Font Loader**
 
 ### Templating
@@ -47,3 +46,4 @@
 * **MooTools** - Erlend
 * **script.aculo.us** - Erlend
 * **underscorejs** - Erlend
+* **SWFObject** - unconfirmed og finner ikke koden i biblioteket (https://code.google.com/p/swfobject/issues/detail?id=662&q=xss)
