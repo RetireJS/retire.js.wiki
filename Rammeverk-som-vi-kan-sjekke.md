@@ -46,4 +46,4 @@
 * **emberjs**  - Erlend - Ferdig
 * **sessvars** - Erlend - ferdig (tok med denne ettersom den beit Yahoo)
 * **Dojo** - Erlend - Ferdig
-* **YUI** - Erlend - Ferdig
+* **YUI** - Erlend - Ferdig (Skeptisk til en del av disse, da de egentlig berører tilhørende flash .swf komponenter - enten må vi se etter flash komponentene, eller nedjustere dem som warnings)
