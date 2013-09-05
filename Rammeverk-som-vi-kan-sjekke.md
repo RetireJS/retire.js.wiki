@@ -3,7 +3,7 @@
 ### Fra http://todomvc.com/
 * **KnockoutJS** - Stian
 * **Ext.js** - Litt usikker på om vi skal ta med denne, ser ut til å være kun en issue i gammel eksempelkode : http://www.cvedetails.com/cve/CVE-2007-2285/
-* **Stapes**
+
 
 ### Fra https://developers.google.com/speed/libraries/devguide
 * **Chrome Frame**
@@ -47,3 +47,4 @@
 * **Maria** - Erlend
 * **Polymer** - Erlend
 * **Sammyjs** - Erlend
+* **Stapes** - Erlend
