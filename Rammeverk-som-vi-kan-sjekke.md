@@ -35,13 +35,13 @@
 
 ## Ferdig
 * **angularjs** - Ståle - Ferdig, men ikke funnet noe (ng-bind-unsafe gir XSS, men API-er slik i 1.0.x/1.1.x [nytt kontekstbasert sikkerhetskonsept](https://github.com/angular/angular.js/commit/bea9422ebfc8e80ee28ad81afc62d2e432c85cbb)  introduseres i versjon 1.2.x)
-* **jQuery** - Erlend - ferdig
-* **jQuery UI** - Erlend - ferdig
-* **Prototypejs** - Erlend - ferdig
-* **emberjs**  - Erlend - Ferdig
-* **sessvars** - Erlend - ferdig (tok med denne ettersom den beit Yahoo)
-* **Dojo** - Erlend - Ferdig
-* **YUI** - Erlend - Ferdig (Skeptisk til en del av disse, da de egentlig berører tilhørende flash .swf komponenter - enten må vi se etter flash komponentene, eller nedjustere dem som warnings)
+* **jQuery** - Erlend 
+* **jQuery UI** - Erlend
+* **Prototypejs** - Erlend 
+* **emberjs**  - Erlend 
+* **sessvars** - Erlend (tok med denne ettersom den beit Yahoo)
+* **Dojo** - Erlend 
+* **YUI** - Erlend - (Skeptisk til en del av disse, da de egentlig berører tilhørende flash .swf komponenter - enten må vi se etter flash komponentene, eller nedjustere dem som warnings)
 * **backbone** - Erlend
 * **Agility.js** - Erlend 
 * **Knockback.js** - Erlend
