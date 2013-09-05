@@ -6,9 +6,6 @@
 
 
 ### Fra https://developers.google.com/speed/libraries/devguide
-* **Chrome Frame**
-* **MooTools**
-* **script.aculo.us**
 * **SWFObject**
 * **Web Font Loader**
 
@@ -48,3 +45,5 @@
 * **Polymer** - Erlend
 * **Sammyjs** - Erlend
 * **Stapes** - Erlend
+* **MooTools** - Erlend
+* **script.aculo.us** - Erlend
