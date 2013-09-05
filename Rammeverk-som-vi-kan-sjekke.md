@@ -6,7 +6,6 @@
 
 
 ### Templating
-* **mustache**
 * **handlebars**
 
 ### Andre:
@@ -44,3 +43,4 @@
 * **underscorejs** - Erlend
 * **SWFObject** - unconfirmed og finner ikke koden i biblioteket (https://code.google.com/p/swfobject/issues/detail?id=662&q=xss)
 * **Web Font Loader**
+* **mustache** usikker på denne: https://github.com/janl/mustache.js/pull/192
