@@ -5,9 +5,6 @@
 * **Ext.js** - Litt usikker på om vi skal ta med denne, ser ut til å være kun en issue i gammel eksempelkode : http://www.cvedetails.com/cve/CVE-2007-2285/
 
 
-### Fra https://developers.google.com/speed/libraries/devguide
-* **Web Font Loader**
-
 ### Templating
 * **mustache**
 * **handlebars**
@@ -47,3 +44,4 @@
 * **script.aculo.us** - Erlend
 * **underscorejs** - Erlend
 * **SWFObject** - unconfirmed og finner ikke koden i biblioteket (https://code.google.com/p/swfobject/issues/detail?id=662&q=xss)
+* **Web Font Loader**
