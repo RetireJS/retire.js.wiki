@@ -2,7 +2,6 @@
 
 ### Fra http://todomvc.com/
 * **KnockoutJS** - Stian
-* **Sammyjs**
 * **Ext.js** - Litt usikker på om vi skal ta med denne, ser ut til å være kun en issue i gammel eksempelkode : http://www.cvedetails.com/cve/CVE-2007-2285/
 * **Stapes**
 
@@ -47,3 +46,4 @@
 * **CanJS** - Erlend
 * **Maria** - Erlend
 * **Polymer** - Erlend
+* **Sammyjs** - Erlend
