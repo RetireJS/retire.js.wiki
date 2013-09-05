@@ -3,7 +3,6 @@
 ### Fra http://todomvc.com/
 * **backbone**
 * **KnockoutJS** - Stian
-* **YUI** - Erlend - påbegynt
 * **Agility.js** 
 * **Knockback.js** 
 * **CanJS**
@@ -47,3 +46,4 @@
 * **emberjs**  - Erlend - Ferdig
 * **sessvars** - Erlend - ferdig (tok med denne ettersom den beit Yahoo)
 * **Dojo** - Erlend - Ferdig
+* **YUI** - Erlend - Ferdig
