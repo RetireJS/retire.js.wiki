@@ -1,8 +1,6 @@
 ## Up for grabs
 
 ### Fra http://todomvc.com/
-* **KnockoutJS** - Stian
-* **Ext.js** - Litt usikker på om vi skal ta med denne, ser ut til å være kun en issue i gammel eksempelkode : http://www.cvedetails.com/cve/CVE-2007-2285/
 
 
 ### Templating
@@ -44,3 +42,5 @@
 * **SWFObject** - unconfirmed og finner ikke koden i biblioteket (https://code.google.com/p/swfobject/issues/detail?id=662&q=xss)
 * **Web Font Loader**
 * **mustache** usikker på denne: https://github.com/janl/mustache.js/pull/192
+* **KnockoutJS** - Stian
+* **Ext.js** - Litt usikker på om vi skal ta med denne, ser ut til å være kun en issue i gammel eksempelkode : http://www.cvedetails.com/cve/CVE-2007-2285/
