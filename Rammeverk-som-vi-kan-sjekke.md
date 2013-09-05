@@ -2,7 +2,7 @@
 
 ### Fra http://todomvc.com/
 * **KnockoutJS** - Stian
-* **Agility.js** 
+
 * **Knockback.js** 
 * **CanJS**
 * **Maria**
@@ -47,3 +47,4 @@
 * **Dojo** - Erlend - Ferdig
 * **YUI** - Erlend - Ferdig (Skeptisk til en del av disse, da de egentlig berører tilhørende flash .swf komponenter - enten må vi se etter flash komponentene, eller nedjustere dem som warnings)
 * **backbone** - Erlend
+* **Agility.js** - Erlend 
