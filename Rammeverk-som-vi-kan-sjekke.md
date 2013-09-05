@@ -2,7 +2,6 @@
 
 ### Fra http://todomvc.com/
 * **KnockoutJS** - Stian
-* **Knockback.js** 
 * **CanJS**
 * **Maria**
 * **Polymer**
@@ -47,3 +46,4 @@
 * **YUI** - Erlend - Ferdig (Skeptisk til en del av disse, da de egentlig berører tilhørende flash .swf komponenter - enten må vi se etter flash komponentene, eller nedjustere dem som warnings)
 * **backbone** - Erlend
 * **Agility.js** - Erlend 
+* **Knockback.js** - Erlend
