@@ -2,7 +2,6 @@
 
 ### Fra http://todomvc.com/
 * **KnockoutJS** - Stian
-
 * **Knockback.js** 
 * **CanJS**
 * **Maria**
