@@ -2,7 +2,6 @@
 
 ### Fra http://todomvc.com/
 * **KnockoutJS** - Stian
-* **CanJS**
 * **Maria**
 * **Polymer**
 * **Sammyjs**
@@ -47,3 +46,4 @@
 * **backbone** - Erlend
 * **Agility.js** - Erlend 
 * **Knockback.js** - Erlend
+* **CanJS** - Erlend
