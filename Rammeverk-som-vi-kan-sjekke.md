@@ -8,7 +8,6 @@
 ### Templating
 * **mustache**
 * **handlebars**
-* **jquery templates**
 
 ### Andre:
 
