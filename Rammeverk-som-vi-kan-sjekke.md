@@ -8,8 +8,8 @@
 
 ### Andre:
 
-* **spine**
-* **zepto**
+* **spine** - Erik
+* **zepto** - Erik
 * **jQuery plugins**
  * **jQuery.rs**
  * **jQuery.royalslider**
