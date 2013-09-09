@@ -4,7 +4,7 @@
 
 
 ### Templating
-* **handlebars**
+* **handlebars** - Erlend
 
 ### Andre:
 
