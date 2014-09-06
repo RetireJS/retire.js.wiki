@@ -9,7 +9,7 @@ Feel free to suggest other libraries as well
 | [jQuery prettyPhoto](http://www.no-margin-for-errors.com/projects/prettyPhoto-jquery-lightbox-clone/) | 2014-09-06 / 3.1.5 | Erlend |
 | [jPlayer](http://jplayer.org/) | 2014-09-06 / 2.7.0 | Erlend |
 | [sessvars](http://www.thomasfrank.se/sessionvars.html) | 2014-09-06 / 1.01 | Erlend |
-| YUI | | |
+| [YUI](http://yuilibrary.com/) | 2014-09-06 / 3.17.2 | Erlend |
 | prototype.js | | |
 | ember | | |
 | dojo | | |
