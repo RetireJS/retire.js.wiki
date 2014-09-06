@@ -8,7 +8,7 @@
 | jQuery UI tooltip | | |
 | jQuery PrettyPhoto | | |
 | jPlayer | | |
-| sessvars | | |
+| [sessvars](http://www.thomasfrank.se/sessionvars.html) | 2014-09-06 | Erlend |
 | YUI | | |
 | prototype.js | | |
 | ember | | |
