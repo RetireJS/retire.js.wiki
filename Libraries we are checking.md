@@ -2,7 +2,7 @@ Feel free to suggest other libraries as well
 
 | Framework | Last checked / Version | Checked by |
 |-----------|------------------------|------------|
-| jQuery | | |
+| [jQuery](http://jquery.com) | 2014-09-06 / 1.11.1 | Erlend |
 | jQuery migrate | | |
 | jQUery mobile | | |
 | jQuery UI dialog | | |
