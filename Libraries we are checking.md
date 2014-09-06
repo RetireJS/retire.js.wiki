@@ -1,5 +1,5 @@
 | Framework | Last checked | Checked by |
------------------------------------------
+|-----------|--------------|------------|
 | jQuery | | |
 | jQuery migrate | | |
 | jQUery mobile | | |
