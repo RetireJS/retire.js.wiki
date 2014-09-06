@@ -1,3 +1,5 @@
+Feel free to suggest other libraries as well
+
 | Framework | Last checked / Version | Checked by |
 |-----------|------------------------|------------|
 | jQuery | | |
