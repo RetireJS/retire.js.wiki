@@ -4,7 +4,7 @@ Feel free to suggest other libraries as well
 |-----------|------------------------|------------|
 | [jQuery](http://jquery.com) | 2014-09-06 / 1.11.1 and 2.1.1 | Erlend |
 | [jQuery migrate](http://jquery.com) | 2014-09-06 / 1.2.1 | Erlend |
-| [jQUery mobile](http://jquerymobile.com/) | 2014-09-06 / 1.4.3 | Erlend |
+| [jQUery mobile](http://jquerymobile.com/changelog/) | 2014-09-06 / 1.4.3 | Erlend |
 | jQuery UI dialog | | |
 | jQuery UI autocomplete | | |
 | jQuery UI tooltip | | |
