@@ -1,5 +1,5 @@
-| Framework | Last checked | Checked by |
-|-----------|--------------|------------|
+| Framework | Last checked / Version | Checked by |
+|-----------|------------------------|------------|
 | jQuery | | |
 | jQuery migrate | | |
 | jQUery mobile | | |
@@ -8,7 +8,7 @@
 | jQuery UI tooltip | | |
 | jQuery PrettyPhoto | | |
 | jPlayer | | |
-| [sessvars](http://www.thomasfrank.se/sessionvars.html) | 2014-09-06 | Erlend |
+| [sessvars](http://www.thomasfrank.se/sessionvars.html) | 2014-09-06 / 1.01 | Erlend |
 | YUI | | |
 | prototype.js | | |
 | ember | | |
