@@ -10,7 +10,7 @@ Feel free to suggest other libraries as well
 | [jPlayer](http://jplayer.org/) | 2014-09-06 / 2.7.0 | Erlend |
 | [sessvars](http://www.thomasfrank.se/sessionvars.html) | 2014-09-06 / 1.01 | Erlend |
 | [YUI](http://yuilibrary.com/) | 2014-09-06 / 3.17.2 | Erlend |
-| prototype.js | | |
+| [prototype](http://prototypejs.org/) | 2014-09-06 / 1.7.2| Erlend |
 | ember | | |
 | dojo | | |
 | Angular| | |
