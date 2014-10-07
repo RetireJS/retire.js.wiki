@@ -13,7 +13,7 @@ Feel free to suggest other libraries as well
 | [prototype](http://prototypejs.org/) | 2014-09-06 / 1.7.2| Erlend |
 | ember | | |
 | dojo | | |
-| Angular| | |
+| Angular| 2014-09-24 / 1.3.0-rc.4 | Erlend |
 | Backbone | | |
 | Mustache | | |
 | Handlebars | | |
