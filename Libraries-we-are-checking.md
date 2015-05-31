@@ -50,8 +50,8 @@ Feel free to suggest other libraries as well
 
 | Framework | Last checked / Version | Checked by |
 |-----------|------------------------|------------|
-| [jQuery prettyPhoto](http://www.no-margin-for-errors.com/projects/prettyPhoto-jquery-lightbox-clone/) | 2014-09-06 / 3.1.5 | Erlend |
-| [jPlayer](http://jplayer.org/) | 2014-09-06 / 2.7.0 | Erlend |
-| [sessvars](http://www.thomasfrank.se/sessionvars.html) | 2014-09-06 / 1.01 | Erlend |
+| [jQuery prettyPhoto](http://www.no-margin-for-errors.com/projects/prettyPhoto-jquery-lightbox-clone/) | 2015-05-31 / 3.1.6 | @eoftedal |
+| [jPlayer](http://jplayer.org/) | 2015-05-31 / 2.9.2 | @eoftedal |
+| [sessvars](http://www.thomasfrank.se/sessionvars.html) | 2015-05-31 / 1.01 | @eoftedal |
 | easyXDM | | |
 | plupload | | |
