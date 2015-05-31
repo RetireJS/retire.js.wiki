@@ -10,7 +10,7 @@ Feel free to suggest other libraries as well
 | [jQuery UI](http://jqueryui.com/changelog/) | 2015-05-31 / 1.11.4 | Erlend |
 | [YUI](http://yuilibrary.com/) | 2015-05-31 / 3.18.1 | Erlend |
 | [prototype](http://prototypejs.org/) | 2015-05-31 / 1.7.2| Erlend |
-| [dojo](https://dojotoolkit.org/) | 2015-05-31| 1.10 | Erlend |
+| [dojo](https://dojotoolkit.org/) | 2015-05-31 / 1.10 | Erlend |
 
 
 ## MV* Frameworks
@@ -18,7 +18,7 @@ Feel free to suggest other libraries as well
 | Framework | Last checked / Version | Checked by |
 |-----------|------------------------|------------|
 | Angular | 2015-05-31 / 1.4.0 | Erlend |
-| ember | | |
+| ember | 2015-05-31 / 1.10.0 | Erlend |
 | Backbone | | |
 | Ampersand | | |
 | [Aurelia](https://github.com/aurelia/framework) | | |
