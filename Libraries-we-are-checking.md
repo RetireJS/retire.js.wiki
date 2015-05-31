@@ -17,7 +17,7 @@ Feel free to suggest other libraries as well
 
 | Framework | Last checked / Version | Checked by |
 |-----------|------------------------|------------|
-| Angular | 2014-09-24 / 1.3.0-rc.4 | Erlend |
+| Angular | 2015-05-31 / 1.4.0 | Erlend |
 | ember | | |
 | Backbone | | |
 | Ampersand | | |
