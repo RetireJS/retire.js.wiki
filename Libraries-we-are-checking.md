@@ -5,12 +5,12 @@ Feel free to suggest other libraries as well
 | Framework | Last checked / Version | Checked by |
 |-----------|------------------------|------------|
 | [jQuery](http://jquery.com) | 2015-05-31 / 1.11.3 and 2.1.4 | Erlend |
-| [jQuery migrate](http://jquery.com) | 2014-09-06 / 1.2.1 | Erlend |
-| [jQUery mobile](http://jquerymobile.com/changelog/) | 2014-09-06 / 1.4.3 | Erlend |
-| [jQuery UI](http://jqueryui.com/changelog/) | 2014-09-06 / 1.11.1 | Erlend |
-| [YUI](http://yuilibrary.com/) | 2014-09-06 / 3.17.2 | Erlend |
-| [prototype](http://prototypejs.org/) | 2014-09-06 / 1.7.2| Erlend |
-| dojo | | |
+| [jQuery migrate](http://jquery.com) | 2015-05-31 / 1.2.1 | Erlend |
+| [jQUery mobile](http://jquerymobile.com/changelog/) | 2015-05-31 / 1.4.5 | Erlend |
+| [jQuery UI](http://jqueryui.com/changelog/) | 2015-05-31 / 1.11.4 | Erlend |
+| [YUI](http://yuilibrary.com/) | 2015-05-31 / 3.18.1 | Erlend |
+| [prototype](http://prototypejs.org/) | 2015-05-31 / 1.7.2| Erlend |
+| [dojo](https://dojotoolkit.org/) | 2015-05-31| 1.10 | Erlend |
 
 
 ## MV* Frameworks
