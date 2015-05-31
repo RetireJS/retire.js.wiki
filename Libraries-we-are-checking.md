@@ -5,21 +5,21 @@ Feel free to suggest other libraries as well
 | Framework | Last checked / Version | Checked by |
 |-----------|------------------------|------------|
 | [jQuery](http://jquery.com) | 2015-05-31 / 1.11.3 and 2.1.4 | @eoftedal |
-| [jQuery migrate](http://jquery.com) | 2015-05-31 / 1.2.1 | Erlend |
-| [jQUery mobile](http://jquerymobile.com/changelog/) | 2015-05-31 / 1.4.5 | Erlend |
-| [jQuery UI](http://jqueryui.com/changelog/) | 2015-05-31 / 1.11.4 | Erlend |
-| [YUI](http://yuilibrary.com/) | 2015-05-31 / 3.18.1 | Erlend |
-| [prototype](http://prototypejs.org/) | 2015-05-31 / 1.7.2| Erlend |
-| [dojo](https://dojotoolkit.org/) | 2015-05-31 / 1.10 | Erlend |
+| [jQuery migrate](http://jquery.com) | 2015-05-31 / 1.2.1 | @eoftedal |
+| [jQUery mobile](http://jquerymobile.com/changelog/) | 2015-05-31 / 1.4.5 | @eoftedal |
+| [jQuery UI](http://jqueryui.com/changelog/) | 2015-05-31 / 1.11.4 | @eoftedal |
+| [YUI](http://yuilibrary.com/) | 2015-05-31 / 3.18.1 | @eoftedal |
+| [prototype](http://prototypejs.org/) | 2015-05-31 / 1.7.2| @eoftedal |
+| [dojo](https://dojotoolkit.org/) | 2015-05-31 / 1.10 | @eoftedal |
 
 
 ## MV* Frameworks
 
 | Framework | Last checked / Version | Checked by |
 |-----------|------------------------|------------|
-| Angular | 2015-05-31 / 1.4.0 | Erlend |
-| ember | 2015-05-31 / 1.10.0 | Erlend |
-| Backbone | 2015-05-31 / 1.2.0 | Erlend |
+| Angular | 2015-05-31 / 1.4.0 | @eoftedal |
+| ember | 2015-05-31 / 1.10.0 | @eoftedal |
+| Backbone | 2015-05-31 / 1.2.0 | @eoftedal |
 | Ampersand | | |
 | [Aurelia](https://github.com/aurelia/framework) | | |
 
