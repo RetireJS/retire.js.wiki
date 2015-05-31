@@ -19,7 +19,7 @@ Feel free to suggest other libraries as well
 |-----------|------------------------|------------|
 | Angular | 2015-05-31 / 1.4.0 | Erlend |
 | ember | 2015-05-31 / 1.10.0 | Erlend |
-| Backbone | | |
+| Backbone | 2015-05-31 / 1.2.0 | Erlend |
 | Ampersand | | |
 | [Aurelia](https://github.com/aurelia/framework) | | |
 
