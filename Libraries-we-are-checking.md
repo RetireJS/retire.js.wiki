@@ -31,6 +31,7 @@ Feel free to suggest other libraries as well
 | Mustache | | |
 | Handlebars | | |
 | Dust | | |
+| Jade | | |
 
 
 ## WYSIWYG Editors
