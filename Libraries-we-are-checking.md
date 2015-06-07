@@ -31,7 +31,7 @@ Note: "checked" here means going through the issue trackers and release notes to
 | Framework | Last checked / Version | Checked by |
 |-----------|------------------------|------------|
 | Mustache | 2015-06-07 / v2.1.0 | @eoftedal |
-| Handlebars | | |
+| Handlebars | 2015-06-07 / v3.0.3 | @eoftedal |
 | Dust | | |
 | Jade | | |
 
