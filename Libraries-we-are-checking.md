@@ -20,8 +20,8 @@ Feel free to suggest other libraries as well
 | Angular | 2015-05-31 / 1.4.0 | @eoftedal |
 | ember | 2015-05-31 / 1.10.0 | @eoftedal |
 | Backbone | 2015-05-31 / 1.2.0 | @eoftedal |
-| Ampersand | | |
-| [Aurelia](https://github.com/aurelia/framework) | | |
+| [Ampersand](https://github.com/AmpersandJS) | 2015-06-07 / 3.0.4 |  @eoftedal |
+| [Aurelia](https://github.com/aurelia/framework) | 2015-06-07 / 0.11.0 | @eoftedal |
 
 
 ## Template Engines
