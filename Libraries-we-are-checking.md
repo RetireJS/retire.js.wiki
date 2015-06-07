@@ -32,8 +32,8 @@ Note: "checked" here means going through the issue trackers and release notes to
 |-----------|------------------------|------------|
 | Mustache | 2015-06-07 / v2.1.0 | @eoftedal |
 | Handlebars | 2015-06-07 / v3.0.3 | @eoftedal |
-| Dust | | |
-| Jade | | |
+| Dust | 2015-06-07 / v0.3.0| @eoftedal |
+| Jade | 2015-06-07 / 1.10.0| @eoftedal |
 
 
 ## WYSIWYG Editors
