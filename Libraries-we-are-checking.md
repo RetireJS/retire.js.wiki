@@ -1,4 +1,6 @@
-Feel free to suggest other libraries as well
+Feel free to suggest other libraries as well.
+
+Note: "checked" here means going through the issue trackers and release notes to see if any security issues have been reported, not necessarily actively looking for new security issues.
 
 ## DOM Libraries
 
@@ -28,7 +30,7 @@ Feel free to suggest other libraries as well
 
 | Framework | Last checked / Version | Checked by |
 |-----------|------------------------|------------|
-| Mustache | | |
+| Mustache | 2015-06-07 / v2.1.0 | @eoftedal |
 | Handlebars | | |
 | Dust | | |
 | Jade | | |
