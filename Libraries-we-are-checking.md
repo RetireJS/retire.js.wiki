@@ -41,7 +41,7 @@ Note: "checked" here means going through the issue trackers and release notes to
 | Framework | Last checked / Version | Checked by |
 |-----------|------------------------|------------|
 | CKEditor | | |
-| TinyMCE | | |
+| [TinyMCE](http://www.tinymce.com/forum/viewforum.php?id=2) | 2015-10-08 / 4.2.6 | @eoftedal |
 | [ACE Editor](https://github.com/ajaxorg/ace/) | | |
 | [Aloha Editor](https://github.com/alohaeditor/Aloha-Editor) | | |
 | OpenBEXI | | |
