@@ -22,18 +22,18 @@ Note: "checked" here means going through the issue trackers and release notes to
 | Angular | 2015-10-08 / 1.4.7 | @eoftedal |
 | ember | 2015-10-08 / 2.1.0 | @eoftedal |
 | Backbone | 2015-10-08 / 1.2.3 | @eoftedal |
-| [Ampersand](https://github.com/AmpersandJS) | 2015-06-07 / 8.0.1 |  @eoftedal |
-| [Aurelia](https://github.com/aurelia/framework) | 2015-06-07 / 0.15.3 | @eoftedal |
+| [Ampersand](https://github.com/AmpersandJS) | 2015-10-08 / 8.0.1 |  @eoftedal |
+| [Aurelia](https://github.com/aurelia/framework) | 2015-10-08 / 0.15.3 | @eoftedal |
 
 
 ## Template Engines
 
 | Framework | Last checked / Version | Checked by |
 |-----------|------------------------|------------|
-| Mustache | 2015-06-07 / v2.1.0 | @eoftedal |
-| Handlebars | 2015-06-07 / v3.0.3 | @eoftedal |
-| Dust | 2015-06-07 / v0.3.0| @eoftedal |
-| Jade | 2015-06-07 / 1.10.0| @eoftedal |
+| Mustache | 2015-10-08 / v2.1.0 | @eoftedal |
+| Handlebars | 2015-10-08 / v4.0.2 | @eoftedal |
+| Dust | 2015-10-08 / v0.3.0| @eoftedal |
+| Jade | 2015-06-07 / 1.11.0| @eoftedal |
 
 
 ## WYSIWYG Editors
