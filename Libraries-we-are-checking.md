@@ -19,11 +19,11 @@ Note: "checked" here means going through the issue trackers and release notes to
 
 | Framework | Last checked / Version | Checked by |
 |-----------|------------------------|------------|
-| Angular | 2015-05-31 / 1.4.0 | @eoftedal |
-| ember | 2015-05-31 / 1.10.0 | @eoftedal |
-| Backbone | 2015-05-31 / 1.2.0 | @eoftedal |
-| [Ampersand](https://github.com/AmpersandJS) | 2015-06-07 / 3.0.4 |  @eoftedal |
-| [Aurelia](https://github.com/aurelia/framework) | 2015-06-07 / 0.11.0 | @eoftedal |
+| Angular | 2015-10-08 / 1.4.7 | @eoftedal |
+| ember | 2015-10-08 / 2.1.0 | @eoftedal |
+| Backbone | 2015-10-08 / 1.2.3 | @eoftedal |
+| [Ampersand](https://github.com/AmpersandJS) | 2015-06-07 / 8.0.1 |  @eoftedal |
+| [Aurelia](https://github.com/aurelia/framework) | 2015-06-07 / 0.15.3 | @eoftedal |
 
 
 ## Template Engines
