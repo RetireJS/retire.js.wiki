@@ -6,13 +6,13 @@ Note: "checked" here means going through the issue trackers and release notes to
 
 | Framework | Last checked / Version | Checked by |
 |-----------|------------------------|------------|
-| [jQuery](http://jquery.com) | 2015-05-31 / 1.11.3 and 2.1.4 | @eoftedal |
-| [jQuery migrate](http://jquery.com) | 2015-05-31 / 1.2.1 | @eoftedal |
-| [jQUery mobile](http://jquerymobile.com/changelog/) | 2015-05-31 / 1.4.5 | @eoftedal |
-| [jQuery UI](http://jqueryui.com/changelog/) | 2015-05-31 / 1.11.4 | @eoftedal |
-| [YUI](http://yuilibrary.com/) | 2015-05-31 / 3.18.1 | @eoftedal |
-| [prototype](http://prototypejs.org/) | 2015-05-31 / 1.7.2| @eoftedal |
-| [dojo](https://dojotoolkit.org/) | 2015-05-31 / 1.10 | @eoftedal |
+| [jQuery](http://jquery.com) | 2015-10-08 / 1.11.3 and 2.1.4 | @eoftedal |
+| [jQuery migrate](http://jquery.com) | 2015-10-08 / 1.2.1 | @eoftedal |
+| [jQUery mobile](http://jquerymobile.com/changelog/) | 2015-10-08 / 1.4.5 | @eoftedal |
+| [jQuery UI](http://jqueryui.com/changelog/) | 2015-10-08 / 1.11.4 | @eoftedal |
+| [YUI](http://yuilibrary.com/) | 2015-10-08 / 3.18.1 | @eoftedal |
+| [prototype](http://prototypejs.org/) | 2015-10-08 / 1.7.3| @eoftedal |
+| [dojo](https://dojotoolkit.org/) | 2015-10-08 / 1.10.4 | @eoftedal |
 
 
 ## MV* Frameworks
