@@ -33,7 +33,7 @@ Note: "checked" here means going through the issue trackers and release notes to
 | Mustache | 2015-10-08 / v2.1.0 | @eoftedal |
 | Handlebars | 2015-10-08 / v4.0.2 | @eoftedal |
 | Dust | 2015-10-08 / v0.3.0| @eoftedal |
-| Jade | 2015-06-07 / 1.11.0| @eoftedal |
+| Jade | 2015-10-08 / 1.11.0| @eoftedal |
 
 
 ## WYSIWYG Editors
@@ -54,7 +54,7 @@ Note: "checked" here means going through the issue trackers and release notes to
 | Framework | Last checked / Version | Checked by |
 |-----------|------------------------|------------|
 | [jQuery prettyPhoto](http://www.no-margin-for-errors.com/projects/prettyPhoto-jquery-lightbox-clone/) | 2015-05-31 / 3.1.6 | @eoftedal |
-| [jPlayer](http://jplayer.org/) | 2015-05-31 / 2.9.2 | @eoftedal |
-| [sessvars](http://www.thomasfrank.se/sessionvars.html) | 2015-05-31 / 1.01 | @eoftedal |
-| easyXDM | 2015-06-07 / 2.4.19 | @eoftedal |
-| plupload | 2015-06-07 / v2.1.4 | @eoftedal |
+| [jPlayer](http://jplayer.org/) | 2015-10-08 / 2.9.2 | @eoftedal |
+| [sessvars](http://www.thomasfrank.se/sessionvars.html) | 2015-10-08 / 1.01 | @eoftedal |
+| easyXDM | 2015-10-08 / 2.4.19 | @eoftedal |
+| plupload | 2015-10-08 / v2.1.8 | @eoftedal |
