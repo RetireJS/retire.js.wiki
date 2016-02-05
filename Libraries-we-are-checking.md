@@ -53,7 +53,7 @@ Note: "checked" here means going through the issue trackers and release notes to
 
 | Framework | Last checked / Version | Checked by |
 |-----------|------------------------|------------|
-| [jQuery prettyPhoto](http://www.no-margin-for-errors.com/projects/prettyPhoto-jquery-lightbox-clone/) | 2015-05-31 / 3.1.6 | @eoftedal |
+| [jQuery prettyPhoto](http://www.no-margin-for-errors.com/projects/prettyPhoto-jquery-lightbox-clone/) | 2016-02-05 / 3.1.6 | @eoftedal |
 | [jPlayer](http://jplayer.org/) | 2016-02-05 / 2.9.2 | @eoftedal |
 | [sessvars](http://www.thomasfrank.se/sessionvars.html) | 2016-02-05 / 1.01 | @eoftedal |
 | easyXDM | 2016-02-05 / 2.4.19 | @eoftedal |
