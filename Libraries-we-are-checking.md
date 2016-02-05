@@ -55,6 +55,6 @@ Note: "checked" here means going through the issue trackers and release notes to
 |-----------|------------------------|------------|
 | [jQuery prettyPhoto](http://www.no-margin-for-errors.com/projects/prettyPhoto-jquery-lightbox-clone/) | 2015-05-31 / 3.1.6 | @eoftedal |
 | [jPlayer](http://jplayer.org/) | 2016-02-05 / 2.9.2 | @eoftedal |
-| [sessvars](http://www.thomasfrank.se/sessionvars.html) | 2015-10-08 / 1.01 | @eoftedal |
-| easyXDM | 2015-10-08 / 2.4.19 | @eoftedal |
-| plupload | 2015-10-08 / v2.1.8 | @eoftedal |
+| [sessvars](http://www.thomasfrank.se/sessionvars.html) | 2016-02-05 / 1.01 | @eoftedal |
+| easyXDM | 2016-02-05 / 2.4.19 | @eoftedal |
+| plupload | 2016-02-05 / v2.1.8 | @eoftedal |
