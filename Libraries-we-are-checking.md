@@ -6,7 +6,7 @@ Note: "checked" here means going through the issue trackers and release notes to
 
 | Framework | Last checked / Version | Checked by |
 |-----------|------------------------|------------|
-| [jQuery](http://jquery.com) | 2015-10-08 / 1.11.3 and 2.1.4 | @eoftedal |
+| [jQuery](http://jquery.com) | 2016-03-05 / 1.12.1 and 2.2.1 | @eoftedal |
 | [jQuery migrate](http://jquery.com) | 2015-10-08 / 1.2.1 | @eoftedal |
 | [jQUery mobile](http://jquerymobile.com/changelog/) | 2015-10-08 / 1.4.5 | @eoftedal |
 | [jQuery UI](http://jqueryui.com/changelog/) | 2015-10-08 / 1.11.4 | @eoftedal |
