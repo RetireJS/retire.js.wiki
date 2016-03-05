@@ -10,7 +10,7 @@ Note: "checked" here means going through the issue trackers and release notes to
 | [jQuery migrate](http://jquery.com) | 2016-03-05 / 1.4.0 | @eoftedal |
 | [jQuery mobile](http://jquerymobile.com/changelog/) | 2016-03-05 / 1.4.5 | @eoftedal |
 | [jQuery UI](http://jqueryui.com/changelog/) | 2016-03-05 / 1.11.4 | @eoftedal |
-| [YUI](http://yuilibrary.com/) | 2015-10-08 / 3.18.1 | @eoftedal |
+| [YUI](http://yuilibrary.com/) | 2016-03-05 / 3.18.1 | @eoftedal |
 | [prototype](http://prototypejs.org/) | 2015-10-08 / 1.7.3| @eoftedal |
 | [dojo](https://dojotoolkit.org/) | 2015-10-08 / 1.10.4 | @eoftedal |
 
