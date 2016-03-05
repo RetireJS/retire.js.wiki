@@ -21,7 +21,7 @@ Note: "checked" here means going through the issue trackers and release notes to
 |-----------|------------------------|------------|
 | Angular | 2016-03-01 / 1.5.0 | @eoftedal |
 | ember | 2016-03-05 / 2.4.1 | @eoftedal |
-| Backbone | 2015-10-08 / 1.3.1 | @eoftedal |
+| Backbone | 2016-03-05 / 1.3.1 | @eoftedal |
 | [Ampersand](https://github.com/AmpersandJS) | 2015-10-08 / 8.0.1 |  @eoftedal |
 | [Aurelia](https://github.com/aurelia/framework) | 2015-10-08 / 0.15.3 | @eoftedal |
 
