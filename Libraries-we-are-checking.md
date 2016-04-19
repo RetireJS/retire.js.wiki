@@ -32,7 +32,7 @@ Note: "checked" here means going through the issue trackers and release notes to
 |-----------|------------------------|------------|
 | Mustache | 2016-04-19 / v2.2.1 | @eoftedal |
 | Handlebars | 2016-04-19 / v4.0.5 | @eoftedal |
-| Dust | 2015-10-08 / v0.3.0| @eoftedal |
+| Dust | 2016-04-19 / v0.3.0| @eoftedal |
 | Jade | 2015-10-08 / 1.11.0| @eoftedal |
 
 
