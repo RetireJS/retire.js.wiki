@@ -7,7 +7,7 @@ Note: "checked" here means going through the issue trackers and release notes to
 | Framework | Last checked / Version | Checked by |
 |-----------|------------------------|------------|
 | [jQuery](http://jquery.com) | 2016-08-17 / 1.12.4 and 3.1.0 | @eoftedal |
-| [jQuery migrate](http://jquery.com) | 2016-03-05 / 1.4.0 | @eoftedal |
+| [jQuery migrate](http://jquery.com) | 2016-08-17 / 1.4.1 | @eoftedal |
 | [jQuery mobile](http://jquerymobile.com/changelog/) | 2016-03-05 / 1.4.5 | @eoftedal |
 | [jQuery UI](http://jqueryui.com/changelog/) | 2016-03-05 / 1.11.4 | @eoftedal |
 | [YUI](http://yuilibrary.com/) | 2016-03-05 / 3.18.1 | @eoftedal |
