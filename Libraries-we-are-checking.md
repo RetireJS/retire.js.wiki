@@ -23,7 +23,7 @@ Note: "checked" here means going through the issue trackers and release notes to
 | ember | 2016-08-23 / 2.7 | @eoftedal |
 | [Backbone](http://backbonejs.org/#changelog) | 2016-08-23 / 1.3.3 | @eoftedal |
 | [Ampersand](https://github.com/AmpersandJS) | 2015-10-08 / 8.0.1 |  @eoftedal |
-| [Aurelia](https://github.com/aurelia/framework) | 2016-03-05 / 1.1.0-beta.1.1.4 | @eoftedal |
+| [Aurelia](https://github.com/aurelia/framework) | 2016-08-23 / 1.0.1 | @eoftedal |
 
 
 ## Template Engines
