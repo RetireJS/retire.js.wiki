@@ -23,16 +23,16 @@ Note: "checked" here means going through the issue trackers and release notes to
 | [ember](http://emberjs.com/blog/) | 2017-03-10 / 2.11 | @eoftedal |
 | [Backbone](http://backbonejs.org/#changelog) | 2017-03-10 / 1.3.3 | @eoftedal |
 | [Ampersand](https://github.com/AmpersandJS) | 2015-10-08 / 8.0.1 |  @eoftedal |
-| [Aurelia](https://github.com/aurelia/framework) | 2016-08-23 / 1.0.1 | @eoftedal |
+| [Aurelia](https://github.com/aurelia/framework) | 2017-03-10 / 1.1.0 | @eoftedal |
 
 
 ## Template Engines
 
 | Framework | Last checked / Version | Checked by |
 |-----------|------------------------|------------|
-| Mustache | 2016-04-19 / v2.2.1 | @eoftedal |
-| Handlebars | 2016-04-19 / v4.0.5 | @eoftedal |
-| Dust | 2016-04-19 / v0.3.0| @eoftedal |
+| [Mustache](https://github.com/aurelia/framework/releases) | 2017-03-10 / v2.3.0 | @eoftedal |
+| [Handlebars](https://github.com/wycats/handlebars.js/releases) | 2017-03-10 / v4.0.6 | @eoftedal |
+| [Dust](https://github.com/linkedin/dustjs/releases) | 2017-03-10 / v2.7.2| @eoftedal |
 | Jade | 2016-04-19 / 1.11.0 (dead: renamed to pugjs)| @eoftedal |
 
 
