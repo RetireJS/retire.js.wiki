@@ -20,7 +20,7 @@ Note: "checked" here means going through the issue trackers and release notes to
 | Framework | Last checked / Version | Checked by |
 |-----------|------------------------|------------|
 | Angular | 2017-05-11 / 1.6.4 | @eoftedal |
-| [ember](http://emberjs.com/blog/) | 2017-03-10 / 2.11 | @eoftedal |
+| [ember](http://emberjs.com/blog/) | 2017-05-11 / 2.13.0 | @eoftedal |
 | [Backbone](http://backbonejs.org/#changelog) | 2017-03-10 / 1.3.3 | @eoftedal |
 | [Ampersand](https://github.com/AmpersandJS) | 2015-10-08 / 8.0.1 |  @eoftedal |
 | [Aurelia](https://github.com/aurelia/framework) | 2017-03-10 / 1.1.0 | @eoftedal |
