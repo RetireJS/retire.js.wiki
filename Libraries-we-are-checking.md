@@ -2,6 +2,8 @@ Feel free to suggest other libraries as well.
 
 Note: "checked" here means going through the issue trackers and release notes to see if any security issues have been reported, not necessarily actively looking for new security issues.
 
+**THIS PAGE IS NO LONGER BEING UPDATED WITH DATES AND VERSIONS!**
+
 ## DOM Libraries
 
 | Framework | Last checked / Version | Checked by |
